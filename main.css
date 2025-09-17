@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+.header{
+    padding-top: 18px;
+    background: #000000;
+}
+.container{
+    max-width: 1220px;
+    width: 100%;
+    margin: 0 auto;
+}
+.header__nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header__wrapper{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.select{
+    color: #ffffff;
+
+font-family: "Inter";
+font-size: 20px;
+font-weight: 700;
+line-height: 24px;
+border: none;
+background-color: transparent;
+}
+.header__btn {
+    width: 192px;
+    background-color: #F1A900;
+    padding: 26px 0;
+    border: none;
+    color: #000000;
+    font-family: "Inter";
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 24px;
+}
+
+.header__list {
+    background-color: #222222;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 25px 0;
+    list-style: none;
+}
+
+.header__link {
+    color: #ffffff;
+    font-family: "Inter";
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 19px;
+    text-decoration: none;
+}
+.hero{
+    padding-top: 349px;
+    padding-bottom: 142px;
+}
+.hero__wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 64px;
+}
+.btn1{
+    width: 235px;
+    background-color: #f1a900;
+    color: #000000;
+
+font-family: "Inter";
+font-size: 40px;
+font-weight: 700;
+line-height: 48px;
+border: none;
+transition: 0.5s ease-in-out;
+}
+.btn1:hover{
+    background-color: red;
+}
+.btn2{
+     width: 235px;
+    background-color: #000000;
+    color: #ffffff;
+
+font-family: "Inter";
+font-size: 40px;
+font-weight: 700;
+line-height: 48px;
+border: none;
+transition: 0.5s ease-in-out;
+}
+.btn2:hover{
+    background-color: red;
+}
+.content{
+    width: 966px;
+    margin: 31px auto;
+    border-radius: 10px;
+    padding: 31px 0;
+    background-color: #F1A90054;
+}
+.hero__title{
+  color: rgba(255, 255, 255, 1);
+
+font-family: "Inter";
+font-size: 64px;
+font-weight: 700;
+line-height: 77px;
+text-align: center;
+}
+.hero{
+    background-image: url(./images/image\ 5\ \(1\).png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.footer{
+    background-color: black;
+    padding-top: 28px;
+}.footer_wrapper{
+    display: flex;
+    align-items: center;
+    gap: 52px;
+}
+.big__wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
